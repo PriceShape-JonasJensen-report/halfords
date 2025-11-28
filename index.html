@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Strategy Report - Halfords.com</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#20274d',
+                            muted: '#84869a',
+                            light: '#f9fbfc',
+                            blue: '#60a5fa'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f9fbfc; color: #84869a; }
+        .bar-anim { transition: width 1s ease-in-out; }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- MASTER HEADER -->
+    <header class="bg-brand-navy text-white shadow-lg">
+        <div class="max-w-5xl mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div>
+                    <div class="text-brand-blue text-xs font-bold tracking-widest uppercase mb-2">Commercial Strategy Audit</div>
+                    <h1 class="text-3xl md:text-4xl font-bold mb-1">Halfords.com</h1>
+                    <p class="text-gray-400 text-sm">Competitive Market Set Analysis • 44,228 SKUs (>£20)</p>
+                </div>
+                
+                <div class="bg-white/5 border border-white/10 rounded-lg p-4 md:text-right min-w-[200px]">
+                    <p class="text-brand-blue text-xs font-bold uppercase mb-1">Total Opportunity Gap</p>
+                    <div class="text-3xl font-bold text-white">£6.53M</div>
+                    <p class="text-xs text-gray-400 mt-1">Pricing Disadvantage Exposure</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10 flex-grow">
+
+        <!-- TWO-PART STRATEGY (CORE NARRATIVE) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            
+            <!-- Card 1: Green (Leadership/Margin) -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-green-500">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-brand-navy font-bold text-lg">PRICE LEADERS</h3>
+                    <span class="bg-green-100 text-green-700 text-xs font-bold px-2 py-1 rounded">STRENGTH</span>
+                </div>
+                <div class="flex items-baseline gap-2 mb-2">
+                    <span class="text-4xl font-bold text-brand-navy">1,743</span>
+                    <span class="text-sm text-brand-muted">Products</span>
+                </div>
+                <p class="text-sm mb-4">Current Price Leadership Base (Only 3.9% of Catalog).</p>
+                
+                <div class="bg-green-50 p-3 rounded-lg border border-green-100">
+                    <p class="text-xs text-green-800 font-semibold mb-1">STRATEGIC GOAL</p>
+                    <p class="text-sm text-green-700">Expand leadership to <strong>6,000+ products</strong>. High potential to capture margin on non-price sensitive long-tail items.</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Red (Risk/Overpriced) -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-red-500">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-brand-navy font-bold text-lg">PRICES TOO HIGH</h3>
+                    <span class="bg-red-100 text-red-700 text-xs font-bold px-2 py-1 rounded">CRITICAL RISK</span>
+                </div>
+                <div class="flex items-baseline gap-2 mb-2">
+                    <span class="text-4xl font-bold text-brand-navy">23,434</span>
+                    <span class="text-sm text-brand-muted">Products</span>
+                </div>
+                <p class="text-sm mb-4"><strong>87.3%</strong> of catalog is overpriced vs. market.</p>
+                
+                <div class="bg-red-50 p-3 rounded-lg border border-red-100">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-xs text-red-800 font-semibold mb-1">AVG. DISADVANTAGE</p>
+                            <p class="text-sm text-red-700"><strong>£243.00</strong> per product</p>
+                        </div>
+                        <div class="text-right">
+                             <p class="text-xs text-red-800 font-semibold mb-1">SALES RISK</p>
+                             <p class="text-sm text-red-700">High</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMPETITOR LANDSCAPE & DRILLDOWN -->
+        <section class="bg-white rounded-xl shadow-sm p-6 md:p-8 mb-12">
+            <div class="mb-8">
+                <h2 class="text-2xl font-bold text-brand-navy mb-2">Market Position by Price Segment</h2>
+                <p class="text-sm">Volume distribution and competitive ranking across key price bands.</p>
+            </div>
+
+            <!-- Visual Drilldown Chart -->
+            <div class="space-y-6 mb-10">
+                <!-- Segment 1 -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold uppercase mb-1">
+                        <span class="text-brand-navy">£20 - £50 (15,314 SKUs)</span>
+                        <span class="text-blue-500">Rank: 8.8 (Strongest)</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-3">
+                        <div class="bg-brand-navy h-3 rounded-full" style="width: 35%"></div>
+                    </div>
+                </div>
+                <!-- Segment 2 -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold uppercase mb-1">
+                        <span class="text-brand-navy">£51 - £100 (11,437 SKUs)</span>
+                        <span class="text-blue-400">Rank: 9.4</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-3">
+                        <div class="bg-brand-navy h-3 rounded-full opacity-80" style="width: 26%"></div>
+                    </div>
+                </div>
+                <!-- Segment 3 -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold uppercase mb-1">
+                        <span class="text-brand-navy">£101 - £200 (10,526 SKUs)</span>
+                        <span class="text-red-500">Rank: 18.7 (Weakening)</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-3">
+                        <div class="bg-brand-navy h-3 rounded-full opacity-60" style="width: 24%"></div>
+                    </div>
+                </div>
+                <!-- Segment 4 -->
+                <div>
+                    <div class="flex justify-between text-xs font-bold uppercase mb-1">
+                        <span class="text-brand-navy">£201 - £500 (5,986 SKUs)</span>
+                        <span class="text-red-600">Rank: 21.0 (Critical Gap)</span>
+                    </div>
+                    <div class="w-full bg-gray-100 rounded-full h-3">
+                        <div class="bg-brand-navy h-3 rounded-full opacity-40" style="width: 13%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Data Table -->
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                    <thead>
+                        <tr class="border-b-2 border-gray-100 text-brand-navy text-xs uppercase tracking-wider">
+                            <th class="py-3 font-bold">Price Segment</th>
+                            <th class="py-3 font-bold">Product Count</th>
+                            <th class="py-3 font-bold">Avg Position</th>
+                            <th class="py-3 font-bold text-right">Price Leaders</th>
+                            <th class="py-3 font-bold text-right">Competitive Coverage</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-50">
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="py-3 font-medium text-brand-navy">£20-50</td>
+                            <td class="py-3">15,314</td>
+                            <td class="py-3 text-green-600 font-bold">8.8</td>
+                            <td class="py-3 text-right">858 (5.6%)</td>
+                            <td class="py-3 text-right">58.7%</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="py-3 font-medium text-brand-navy">£51-100</td>
+                            <td class="py-3">11,437</td>
+                            <td class="py-3 text-blue-500 font-bold">9.4</td>
+                            <td class="py-3 text-right">411 (3.6%)</td>
+                            <td class="py-3 text-right">54.1%</td>
+                        </tr>
+                        <tr class="bg-red-50/50 hover:bg-red-50 transition-colors">
+                            <td class="py-3 font-medium text-brand-navy">£101-200</td>
+                            <td class="py-3">10,526</td>
+                            <td class="py-3 text-red-500 font-bold">18.7</td>
+                            <td class="py-3 text-right">247 (2.3%)</td>
+                            <td class="py-3 text-right">63.7%</td>
+                        </tr>
+                        <tr class="bg-red-50/50 hover:bg-red-50 transition-colors">
+                            <td class="py-3 font-medium text-brand-navy">£201-500</td>
+                            <td class="py-3">5,986</td>
+                            <td class="py-3 text-red-600 font-bold">21.0</td>
+                            <td class="py-3 text-right">184 (3.1%)</td>
+                            <td class="py-3 text-right">69.5%</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition-colors">
+                            <td class="py-3 font-medium text-brand-navy">£500+</td>
+                            <td class="py-3">965</td>
+                            <td class="py-3 text-blue-500 font-bold">11.4</td>
+                            <td class="py-3 text-right">43 (4.5%)</td>
+                            <td class="py-3 text-right">81.1%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="mt-6 bg-blue-50 p-4 rounded-lg border border-blue-100 flex items-start gap-3">
+                <div class="bg-blue-100 p-2 rounded-full text-blue-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 1118 0z" />
+                    </svg>
+                </div>
+                <div>
+                    <h4 class="text-brand-navy font-bold text-sm">Strategic Insight</h4>
+                    <p class="text-xs text-brand-muted mt-1">Your position weakens significantly in mid-range products (£101-500), where you average 18th-21st position. This segment represents your highest immediate optimization potential.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTION PLAN -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-brand-navy mb-6">Strategic Implementation Plan</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Phase 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-brand-navy">
+                    <div class="flex justify-between mb-4">
+                        <span class="text-xs font-bold text-brand-navy uppercase tracking-wider bg-gray-100 px-2 py-1 rounded">Phase 1: 0-6 Months</span>
+                        <span class="text-xs font-bold text-green-600">Quick Wins</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2">Price Leadership Expansion</h3>
+                    <ul class="text-sm space-y-3 mt-4">
+                        <li class="flex items-start gap-2">
+                            <span class="text-green-500 font-bold">•</span>
+                            <span><strong>Target Top 50 Overpriced:</strong> Address products with 30-99% price gaps immediately.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-green-500 font-bold">•</span>
+                            <span><strong>Low-Hanging Fruit:</strong> Focus heavily on the £20-100 segment where gap is small (Rank 8.8 vs 18+).</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-green-500 font-bold">•</span>
+                            <span><strong>Dynamic Monitoring:</strong> Implement daily checks for top 500 volume drivers.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-brand-blue">
+                    <div class="flex justify-between mb-4">
+                        <span class="text-xs font-bold text-brand-navy uppercase tracking-wider bg-gray-100 px-2 py-1 rounded">Phase 2: 6-12 Months</span>
+                        <span class="text-xs font-bold text-brand-blue">Strategic Shift</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-brand-navy mb-2">Strategic Repositioning</h3>
+                    <ul class="text-sm space-y-3 mt-4">
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-blue font-bold">•</span>
+                            <span><strong>Fix the Gap:</strong> Prioritize the £101-500 segments to move Rank from ~20 to <10.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-blue font-bold">•</span>
+                            <span><strong>Tiered Strategy:</strong> Differentiate pricing rules based on competitive density.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-brand-blue font-bold">•</span>
+                            <span><strong>Target:</strong> Improve average market position from 13.4 to under 10 globally.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINANCIAL FOOTER -->
+        <footer class="bg-brand-navy text-white rounded-xl shadow-lg overflow-hidden">
+            <div class="p-8 md:p-10">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                    
+                    <div class="text-center md:text-left">
+                        <h2 class="text-xl font-bold mb-2">Conservative Year 1 Projection</h2>
+                        <p class="text-brand-blue text-sm mb-6">Based on 50% realization of identified quick wins.</p>
+                        
+                        <div class="grid grid-cols-2 gap-8 text-left">
+                            <div>
+                                <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Min. Revenue Uplift</p>
+                                <p class="text-2xl font-bold text-green-400">£2.3M</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Est. Annual ROI</p>
+                                <p class="text-2xl font-bold text-green-400">1,150%</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm border border-white/10 w-full md:w-auto text-center">
+                        <p class="text-sm text-gray-300 mb-4 max-w-xs mx-auto">
+                            Unlock the full £7M+ potential in your catalogue.
+                        </p>
+                        <button class="bg-white text-brand-navy font-bold py-3 px-8 rounded hover:bg-brand-blue hover:text-white transition-colors duration-200 w-full md:w-auto">
+                            Book Strategic Review
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-black/20 py-4 px-8 text-center md:text-left">
+                <p class="text-xs text-gray-500">
+                    *Analysis excludes outliers with variance >300% to ensure data integrity. Projections assume 2-5% market share improvement.
+                </p>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
